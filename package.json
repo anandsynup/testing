@@ -1,0 +1,16 @@
+{
+  "name": "local-business-sync",
+  "version": "1.0.0",
+  "description": "Sync new local business data from Targetron API into MySQL",
+  "main": "sync_businesses.js",
+  "type": "commonjs",
+  "scripts": {
+    "sync": "node sync_businesses.js",
+    "seed": "node seed_from_file.js"
+  },
+  "dependencies": {
+    "axios": "1.13.5",
+    "dotenv": "17.3.1",
+    "mysql2": "3.16.1"
+  }
+}
